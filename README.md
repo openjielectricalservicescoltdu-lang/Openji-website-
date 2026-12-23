@@ -1,157 +1,21 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>OPENJI Electrical Services Co. Ltd | Uganda</title>
-<meta name="description" content="OPENJI Electrical Services Co. Ltd - Industrial Machines, Solar, CCTV, Generator, Motor Rewinding, AC Installation in Kampala, Uganda.">
-<style>
-*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,Helvetica,sans-serif}
-:root{--navy:#0a1e4e;--navy2:#122a6b;--yellow:#ffc400;--dark:#111;--light:#f4f6fb;--white:#fff}
-body{color:#222;line-height:1.6}
-a{text-decoration:none}
-.topbar{background:var(--navy);color:#fff;font-size:13px;padding:8px 5%}
-.topbar .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;max-width:1200px;margin:auto}
-.topbar a{color:#fff}
-header{position:sticky;top:0;background:#fff;box-shadow:0 2px 10px rgba(0,0,0,.1);z-index:10}
-.nav{max-width:1200px;margin:auto;padding:12px 5%;display:flex;justify-content:space-between;align-items:center}
-.logo{display:flex;align-items:center;gap:12px}
-.logo-badge{width:52px;height:52px;background:var(--navy);border:3px solid var(--yellow);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:26px;color:var(--yellow)}
-.logo h1{font-size:22px;color:var(--navy);line-height:1}
-.logo h1 span{color:#e6a800}
-.logo p{font-size:11px;letter-spacing:2px;color:#666}
-nav{display:flex;gap:20px;align-items:center}
-nav a{color:#222;font-weight:700;font-size:14px}
-nav a:hover{color:var(--navy2)}
-.btn{background:var(--yellow);color:#000;padding:11px 20px;border-radius:30px;font-weight:800;display:inline-block;border:none;cursor:pointer}
-.btn-navy{background:var(--navy);color:#fff}
-.hero{background:linear-gradient(90deg,#0a1e4e 55%,rgba(10,30,78,.2)),url('https://images.unsplash.com/photo-1621905251189-08b45d6a269e?w=1200&q=80') center/cover;color:#fff;padding:70px 5%}
-.hero-inner{max-width:1200px;margin:auto}
-.badge{background:var(--yellow);color:#000;padding:6px 14px;border-radius:20px;font-size:12px;font-weight:800;display:inline-block}
-.hero h2{font-size:48px;line-height:1.1;margin:18px 0;max-width:650px}
-.hero h2 span{color:var(--yellow)}
-.hero p{max-width:600px;opacity:.9;margin-bottom:22px}
-.hero-btns{display:flex;gap:12px;flex-wrap:wrap}
-.stats{display:flex;gap:20px;margin-top:30px;flex-wrap:wrap}
-.stats div{background:rgba(255,255,255,.12);padding:14px 18px;border-radius:12px;backdrop-filter:blur(5px)}
-.stats b{font-size:22px;color:var(--yellow);display:block}
-.section{max-width:1200px;margin:auto;padding:60px 5%}
-.section h3{color:var(--navy);font-size:32px;margin-bottom:8px}
-.section h3 span{color:#e6a800}
-.center{text-align:center}
-.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:30px}
-.card{background:#fff;border:1px solid #e5e8f0;border-radius:16px;padding:22px;box-shadow:0 4px 14px rgba(0,0,0,.05)}
-.card .icon{font-size:34px;margin-bottom:10px}
-.card h4{color:var(--navy);margin-bottom:8px;font-size:17px}
-.card p{font-size:14px;color:#555}
-.card a{color:var(--navy2);font-weight:800;font-size:13px}
-.about{display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:center}
-.about img{width:100%;border-radius:16px;height:340px;object-fit:cover}
-.check{list-style:none;margin:18px 0}
-.check li{padding:6px 0}
-.check li:before{content:"✓ ";color:#1a9c4a;font-weight:900}
-.why{background:var(--navy);color:#fff}
-.why .section h3{color:#fff}
-.why .section h3 span{color:var(--yellow)}
-.why-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:25px}
-.why-box{background:rgba(255,255,255,.1);padding:20px;border-radius:14px;text-align:center}
-.why-box b{font-size:28px;color:var(--yellow)}
-.quote{background:var(--yellow);border-radius:18px;padding:30px;display:grid;grid-template-columns:1fr 1fr;gap:20px}
-.quote input,.quote select,.quote textarea{width:100%;padding:12px;border-radius:8px;border:1px solid #ddd;margin-bottom:10px}
-footer{background:#071233;color:#fff;padding:50px 5% 20px}
-.foot{max-width:1200px;margin:auto;display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:30px}
-.foot h4{color:var(--yellow);margin-bottom:12px}
-.foot a,.foot p{color:#d6dcf5;font-size:14px}
-.copy{border-top:1px solid rgba(255,255,255,.15);margin-top:30px;padding-top:15px;text-align:center;font-size:13px;color:#aaa}
-.whatsapp{position:fixed;right:18px;bottom:18px;background:#25D366;color:#fff;padding:14px 18px;border-radius:50px;font-weight:800;box-shadow:0 6px 20px rgba(0,0,0,.25);z-index:99}
-@media(max-width:900px){.grid,.why-grid{grid-template-columns:repeat(2,1fr)}.about,.quote,.foot{grid-template-columns:1fr}.hero h2{font-size:34px}nav{display:none}}
-</style>
-</head>
-<body>
-
-<div class="topbar"><div class="wrap">
-<div>📞 +256 707 546 782 | +256 704 446 616 &nbsp; ✉️ openjielectricalservicescoltd@gmail.com</div>
-<div>📍 Kampala, Uganda | TikTok: @openjielectricalservices</div>
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>OPENJI Electrical Services Co. Ltd - Kampala</title><style>*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}.top{background:#0a1e4e;color:#fff;padding:8px 5%;display:flex;justify-content:space-between;font-size:12px;flex-wrap:wrap}.head{background:#fff;padding:10px 5%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap}.logo img{height:58px}.nav{display:flex;gap:15px;font-size:13px;font-weight:700}.nav a{color:#0a1e4e;text-decoration:none}.q{background:#ffc400;color:#000;padding:11px 20px;border-radius:25px;font-weight:800;font-size:13px;text-decoration:none}.hero{display:flex;background:#0a1e4e;color:#fff}.hl{flex:1;padding:45px 5%}.hl span{background:#ffc400;color:#000;font-size:11px;font-weight:800;padding:6px 12px;border-radius:20px}.hl h1{font-size:44px;line-height:1.1;margin:16px 0}.hl h1 i{color:#ffc400;font-style:normal;font-family:Georgia,serif}.hl p{font-size:14px;opacity:.85;line-height:1.6}.btns{display:flex;gap:12px;margin-top:20px;flex-wrap:wrap}.btns a{padding:13px 22px;border-radius:25px;font-weight:800;font-size:13px;text-decoration:none}.y{background:#ffc400;color:#000}.o{border:1.5px solid #fff;color:#fff}.trust{display:flex;gap:20px;margin-top:25px;font-size:11px;flex-wrap:wrap}.trust b{display:block}.hr{flex:1.1;position:relative;min-height:380px}.hr img{width:100%;height:100%;object-fit:cover;display:block}.f1,.f2{position:absolute;right:16px;background:#fff;color:#000;padding:10px 12px;border-radius:10px;font-size:11px;font-weight:700;box-shadow:0 5px 20px rgba(0,0,0,.25);width:145px}.f1{top:90px}.f2{top:195px}.bar{display:flex;justify-content:space-around;padding:16px 5%;font-size:12px;text-align:center;flex-wrap:wrap;gap:10px}.bar b{display:block;color:#0a1e4e}.sec{padding:40px 5%;background:#eef3ff;text-align:center}.sec h2{font-size:34px;color:#0a1e4e}.sec h2 i{color:#e6a800;font-style:normal}.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:25px;text-align:left}.card{background:#fff;border-radius:12px;overflow:hidden;box-shadow:0 4px 15px rgba(0,0,0,.07)}.card img{width:100%;height:135px;object-fit:cover}.card div{padding:13px}.num{background:#ffc400;width:24px;height:24px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;font-weight:800;font-size:12px}.card h3{font-size:14px;color:#0a1e4e;margin:6px 0 2px}.card p{font-size:11px;color:#666;line-height:1.5}.card a{color:#e6a800;font-weight:800;font-size:11px;text-decoration:none}.about{display:flex;gap:30px;padding:40px 5%;align-items:center}.about img{width:48%;border-radius:12px;height:340px;object-fit:cover}.about h2{font-size:30px;color:#0a1e4e;line-height:1.2}.about h2 i{color:#e6a800;font-style:normal}.about p{font-size:13px;color:#555;line-height:1.6;margin:10px 0}.cta{background:#0a1e4e;color:#fff;padding:22px 5%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px}.cta a{background:#ffc400;color:#000;padding:12px 22px;border-radius:25px;font-weight:800;text-decoration:none}.foot{background:#071233;color:#fff;padding:30px 5%;display:grid;grid-template-columns:repeat(4,1fr);gap:18px;font-size:12px;line-height:1.9}.foot b{color:#ffc400}.copy{background:#04081a;color:#aaa;text-align:center;padding:10px;font-size:11px}.float{position:fixed;bottom:18px;right:18px;background:#25D366;color:#fff;padding:12px 18px;border-radius:30px;font-weight:800;z-index:999;text-decoration:none}@media(max-width:800px){.nav{display:none}.hero{flex-direction:column}.hl h1{font-size:30px}.grid{grid-template-columns:1fr 1fr}.about{flex-direction:column}.about img{width:100%;height:240px}.foot{grid-template-columns:1fr 1fr}.hr{min-height:260px}}</style></head><body>
+<div class="top"><span>📞 +256 707 546 782 | +256 704 446 616 | ✉️ openjielectricalservicescoltd@gmail.com</span><span>📍 Kampala, Uganda</span></div>
+<div class="head"><div class="logo"><img src="logo.jpg"></div><div class="nav"><a href="#">Home</a><a href="#about">About Us</a><a href="#services">Our Services</a><a href="#contact">Contact Us</a></div><a class="q" href="https://wa.me/256771268878">Get a Quote →</a></div>
+<div class="hero"><div class="hl"><span>⚡ YOUR TRUSTED ELECTRICAL PARTNER</span><h1>Powering Your World<br><i>with Professional Excellence</i></h1><p>Design. Install. Maintain. Power Your Future — Professional electrical, solar, CCTV and industrial solutions for homes, businesses and industries across Uganda.</p><div class="btns"><a class="y" href="#services">Explore Our Services →</a><a class="o" href="#about">▶ Our Company</a></div><div class="trust"><span>🛡️ <b>Safe Work</b>Quality Service</span><span>⚡ <b>Reliable Power</b>Lasting Solutions</span><span>⚙️ <b>Expert Team</b>Customer Satisfaction</span></div></div><div class="hr"><img src="https://images.unsplash.com/photo-1621905251189-08b45d6a269e?w=1100&q=80"><div class="f1">📹 CCTV Surveillance<br>Secure & Monitor 24/7</div><div class="f2">☀️ Hybrid Solar<br>Clean & Reliable Energy</div></div></div>
+<div class="bar"><span>⚙️ <b>Quality Work</b>Certified & Trusted</span><span>👥 <b>Expert Team</b>Skilled Professionals</span><span>🕐 <b>Timely Service</b>Fast & Reliable</span><span>🤝 <b>Customer Satisfaction</b>Our Priority Always</span></div>
+<div class="sec" id="services"><small style="color:#e6a800;font-weight:800">— OUR SERVICES —</small><h2>What We Do <i>Best</i></h2><p style="font-size:13px;color:#555;margin-top:8px">From industrial machines to home comfort, we deliver complete electrical solutions.</p><div class="grid">
+<div class="card"><img src="https://images.unsplash.com/photo-1581094794329-c8112a89af12?w=600&q=80"><div><span class="num">1</span><h3>Industrial Machines</h3><p>Installation & Maintenance of motors and industrial machinery.</p><a href="https://wa.me/256771268878">Learn More →</a></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1509391366360-2e959784a276?w=600&q=80"><div><span class="num">2</span><h3>Hybrid Solar System</h3><p>Reliable solar power systems for homes and businesses.</p><a href="https://wa.me/256771268878">Learn More →</a></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1558002038-1055907df827?w=600&q=80"><div><span class="num">3</span><h3>CCTV Camera</h3><p>Surveillance & Networking for total security.</p><a href="https://wa.me/256771268878">Learn More →</a></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=600&q=80"><div><span class="num">4</span><h3>Domestic & Commercial</h3><p>Safe, efficient wiring and installations for any property.</p><a href="https://wa.me/256771268878">Learn More →</a></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1581092160562-40aa08e78837?w=600&q=80"><div><span class="num">5</span><h3>Generator</h3><p>Supply, installation and maintenance of generators.</p><a href="https://wa.me/256771268878">Learn More →</a></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1621905251918-48416bd8575a?w=600&q=80"><div><span class="num">6</span><h3>Electrical Control Panels</h3><p>Custom design and installation of control panels.</p><a href="https://wa.me/256771268878">Learn More →</a></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?w=600&q=80"><div><span class="num">7</span><h3>Motor Rewinding</h3><p>Expert rewinding for longer motor life and performance.</p><a href="https://wa.me/256771268878">Learn More →</a></div></div>
+<div class="card"><img src="https://hvacseer.com/wp-content/uploads/2022/10/Air-conditioner-in-bedroom-1024x683.jpg"><div><span class="num">8</span><h3>AC Installation and Services</h3><p>Installation, servicing and repairs for cool comfort.</p><a href="https://wa.me/256771268878">Learn More →</a></div></div>
 </div></div>
-
-<header><div class="nav">
-<div class="logo"><div class="logo-badge">⚡</div><div><h1>OPENJI <span>ELECTRICAL</span></h1><p>SERVICES CO. LTD</p></div></div>
-<nav><a href="#home">Home</a><a href="#about">About Us</a><a href="#services">Services</a><a href="#why">Why Us</a><a href="#contact">Contact</a><a class="btn" href="#quote">Get a Quote</a></nav>
-</div></header>
-
-<section class="hero" id="home"><div class="hero-inner">
-<span class="badge">★ TRUSTED ELECTRICAL EXPERTS IN UGANDA</span>
-<h2>Powering Your World with <span>Professional Excellence</span></h2>
-<p>Design. Install. Maintain. Power Your Future. From homes to industries, we deliver safe, reliable and modern electrical solutions.</p>
-<div class="hero-btns">
-<a class="btn" href="#quote">Get a Free Quote →</a>
-<a class="btn btn-navy" href="https://wa.me/256771268878" target="_blank">💬 WhatsApp Us</a>
-</div>
-<div class="stats"><div><b>8+</b> Services</div><div><b>100%</b> Safe Work</div><div><b>24/7</b> Support</div><div><b>Kampala</b> Based</div></div>
-</div></section>
-
-<section class="section" id="services">
-<div class="center"><span class="badge">OUR SERVICES</span><h3>What We Do Best <span>For You</span></h3><p>Complete electrical solutions for homes, businesses and industries.</p></div>
-<div class="grid">
-<div class="card"><div class="icon">🏭</div><h4>Industrial Machines</h4><p>Installation & Maintenance of industrial machines and motors.</p><a href="#quote">Get Service →</a></div>
-<div class="card"><div class="icon">☀️</div><h4>Hybrid Solar System</h4><p>Hybrid solar installation for reliable power day and night.</p><a href="#quote">Get Service →</a></div>
-<div class="card"><div class="icon">📹</div><h4>CCTV Camera & Networking</h4><p>CCTV surveillance, networking and security systems.</p><a href="#quote">Get Service →</a></div>
-<div class="card"><div class="icon">🏠</div><h4>Domestic & Commercial</h4><p>House wiring, commercial installation and maintenance.</p><a href="#quote">Get Service →</a></div>
-<div class="card"><div class="icon">🔋</div><h4>Generator Installation</h4><p>Generator installation, servicing and backup power.</p><a href="#quote">Get Service →</a></div>
-<div class="card"><div class="icon">🎛️</div><h4>Control Panels</h4><p>Electrical control panels design & installation.</p><a href="#quote">Get Service →</a></div>
-<div class="card"><div class="icon">⚙️</div><h4>Motor Rewinding</h4><p>Professional motor rewinding and repair services.</p><a href="#quote">Get Service →</a></div>
-<div class="card"><div class="icon">❄️</div><h4>AC Installation</h4><p>AC installation, servicing and maintenance.</p><a href="#quote">Get Service →</a></div>
-</div>
-</section>
-
-<section class="section" id="about"><div class="about">
-<img src="https://images.unsplash.com/photo-1621905252507-b35492cc74b4?w=900&q=80" alt="Electrician at work">
-<div>
-<span class="badge">ABOUT US</span>
-<h3>A Brighter Tomorrow Starts With <span>Reliable Power</span></h3>
-<p>OPENJI Electrical Services Co. Ltd is a Ugandan company committed to safe work, reliable power and expert service. We handle design, installation and maintenance for homes, offices, factories and institutions.</p>
-<ul class="check"><li>Certified and experienced electricians</li><li>Quality materials and neat workmanship</li><li>Fair pricing and fast response in Kampala</li><li>After-service support and maintenance</li></ul>
-<a class="btn" href="#contact">Contact Us →</a>
-</div></div></section>
-
-<section class="why" id="why"><div class="section">
-<div class="center"><h3>Why Choose <span>OPENJI?</span></h3><p>We don't just connect wires. We power your future.</p></div>
-<div class="why-grid">
-<div class="why-box"><b>🛡️</b><h4>Safe Work</h4><p>Safety first on every job</p></div>
-<div class="why-box"><b>⚡</b><h4>Reliable Power</h4><p>Stable, long-lasting installations</p></div>
-<div class="why-box"><b>👷</b><h4>Expert Team</h4><p>Trained professionals</p></div>
-<div class="why-box"><b>💰</b><h4>Affordable</h4><p>Best value in Uganda</p></div>
-</div></div></section>
-
-<section class="section" id="quote"><div class="quote">
-<div><h3>Get a Free Quote Today</h3><p>Tell us what you need. We reply on WhatsApp within minutes during working hours.</p><p style="margin-top:15px"><b>📞 Call:</b> +256 707 546 782<br><b>📞 Call 2:</b> +256 704 446 616<br><b>💬 WhatsApp:</b> +256 771 268 878<br><b>✉️ Email:</b> openjielectricalservicescoltd@gmail.com<br><b>📍 Location:</b> Kampala, Uganda</p></div>
-<form onsubmit="sendWhatsApp(event)">
-<input id="name" placeholder="Your Name *" required>
-<input id="phone" placeholder="Your Phone *" required>
-<select id="service"><option>Industrial Machines</option><option>Hybrid Solar System</option><option>CCTV Camera & Networking</option><option>Domestic & Commercial Installation</option><option>Generator Installation</option><option>Electrical Control Panels</option><option>Motor Rewinding</option><option>AC Installation</option></select>
-<textarea id="msg" rows="3" placeholder="Describe your project..."></textarea>
-<button class="btn btn-navy" style="width:100%">Send via WhatsApp →</button>
-</form>
-</div></section>
-
-<footer id="contact"><div class="foot">
-<div><div class="logo" style="margin-bottom:10px"><div class="logo-badge">⚡</div><div><h1 style="color:#fff">OPENJI <span style="color:var(--yellow)">ELECTRICAL</span></h1><p style="color:#aaa">SERVICES CO. LTD</p></div></div><p>Design. Install. Maintain. Power Your Future.</p><p style="margin-top:10px">TikTok: @openjielectricalservices</p></div>
-<div><h4>Quick Links</h4><p><a href="#home">Home</a><br><a href="#about">About Us</a><br><a href="#services">Our Services</a><br><a href="#quote">Get a Quote</a></p></div>
-<div><h4>Contact</h4><p>Kampala, Uganda<br>+256 707 546 782<br>+256 704 446 616<br>WhatsApp: +256 771 268 878<br>openjielectricalservicescoltd@gmail.com</p></div>
-</div><div class="copy">© 2026 OPENJI Electrical Services Co. Ltd. All Rights Reserved. | Safe Work • Reliable Power • Expert Team</div></footer>
-
-<a class="whatsapp" href="https://wa.me/256771268878?text=Hello%20OPENJI%2C%20I%20need%20electrical%20services" target="_blank">💬 Chat on WhatsApp</a>
-
-<script>
-function sendWhatsApp(e){
-e.preventDefault();
-var name=document.getElementById('name').value;
-var phone=document.getElementById('phone').value;
-var service=document.getElementById('service').value;
-var msg=document.getElementById('msg').value;
-var text="Hello OPENJI, my name is "+name+". Phone: "+phone+". I need: "+service+". Details: "+msg;
-window.open("https://wa.me/256771268878?text="+encodeURIComponent(text),"_blank");
-}
-</script>
-</body>
-</html>
+<div class="about" id="about"><img src="https://images.unsplash.com/photo-1621905252507-b35492cc74b4?w=900&q=80"><div><span style="background:#ffc400;padding:5px 10px;border-radius:15px;font-size:11px;font-weight:800">ABOUT OPENJI</span><h2 style="margin-top:10px">A Brighter Tomorrow<br>Starts With <i>Reliable Power</i></h2><p>OPENJI Electrical Services Co. Ltd is a trusted electrical company in Kampala, Uganda, committed to quality, safety and innovation. We power homes, businesses and industries with professional excellence.</p><p>✔️ Quality Workmanship &nbsp; ✔️ Affordable Pricing<br>✔️ Safety First &nbsp; ✔️ Timely Delivery</p><div class="btns"><a class="y" href="https://wa.me/256771268878">More About Us →</a><a style="color:#0a1e4e;font-weight:800;font-size:13px">📞 Need Help?<br>+256 707 546 782</a></div></div></div>
+<div class="cta"><span><b>SAFE WORK</b> QUALITY SERVICE | <b>RELIABLE POWER</b> LASTING SOLUTIONS | <b>EXPERT TEAM</b> CUSTOMER SATISFACTION</span><a href="https://wa.me/256771268878">Get a Free Consultation →</a></div>
+<div class="foot" id="contact"><div><h3 style="color:#ffc400">OPENJI</h3><p>Powering Your World with Professional Excellence</p></div><div><b>Quick Links</b><br>Home<br>About Us<br>Our Services<br>Contact Us</div><div><b>Our Services</b><br>Industrial Machines<br>Hybrid Solar<br>CCTV & Networking<br>Domestic & Commercial<br>Generator<br>Control Panels</div><div><b>Contact Info</b><br>📍 Kampala, Uganda<br>📞 +256 707 546 782<br>📞 +256 704 446 616<br>✉️ openjielectricalservicescoltd@gmail.com<br>TikTok: @openjielectricalservices</div></div>
+<div class="copy">© 2025 OPENJI Electrical Services Co. Ltd. All Rights Reserved.</div>
+<a class="float" href="https://wa.me/256771268878">💬 Chat with us</a></body></html>
+ 
